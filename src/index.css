@@ -234,6 +234,16 @@ img { display: block; max-width: 100%; }
   margin-right: 0.5rem;
 }
 
+.film-card__supplementary {
+  font-size: 0.8rem;
+  color: var(--gray-mid);
+  margin-bottom: 0.9rem;
+  padding: 0.5rem 0.8rem;
+  background: var(--cream);
+  border-left: 2px solid var(--gray-light);
+  line-height: 1.5;
+}
+
 .film-card__description {
   font-size: 0.9rem;
   color: var(--gray-dark);

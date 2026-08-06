@@ -41,6 +41,13 @@ export default function FilmCard({ film }) {
         </p>
       )}
 
+      {film.supplementary && (
+        <p className="film-card__supplementary">
+          <span className="film-card__watch-label">Also</span>
+          {film.supplementary}
+        </p>
+      )}
+
       <ul className="film-card__tags">
         {film.tags.map((tag) => (
           <li key={tag} className="film-card__tag">

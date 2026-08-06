@@ -7,8 +7,8 @@ export default function Schedule() {
       <div className="page__header">
         <h1 className="page__title">Schedule</h1>
         <p className="page__subtitle">
-          24 designers across 23 weeks — roughly chronological, with one double-feature night.
-          Wednesdays from September 2026 to February 2027.
+          25 designers across 24 weeks — roughly chronological, with one double-feature night.
+          Wednesdays from September 2026 to March 2027.
         </p>
       </div>
 

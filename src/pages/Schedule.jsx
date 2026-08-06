@@ -1,22 +1,37 @@
-import { films } from "../data/films";
+import { films, eras } from "../data/films";
 import FilmCard from "../components/FilmCard";
 
 export default function Schedule() {
-  const sorted = [...films].sort((a, b) => new Date(a.date) - new Date(b.date));
-
   return (
     <main className="page">
       <div className="page__header">
         <h1 className="page__title">Schedule</h1>
         <p className="page__subtitle">
-          A curated series of fashion documentaries and shows — screened weekly.
+          22 screenings — one designer per week, in roughly chronological order.
+          Wednesdays from August 2026 to January 2027.
         </p>
       </div>
-      <div className="schedule">
-        {sorted.map((film) => (
-          <FilmCard key={film.id} film={film} />
-        ))}
-      </div>
+
+      {eras.map((era) => {
+        const eraFilms = films
+          .filter((f) => f.era === era.id)
+          .sort((a, b) => new Date(a.date) - new Date(b.date));
+        if (eraFilms.length === 0) return null;
+
+        return (
+          <section key={era.id} className="era-section">
+            <div className="era-section__header">
+              <h2 className="era-section__label">{era.label}</h2>
+              <span className="era-section__years">{era.years}</span>
+            </div>
+            <div className="schedule">
+              {eraFilms.map((film) => (
+                <FilmCard key={film.id} film={film} />
+              ))}
+            </div>
+          </section>
+        );
+      })}
     </main>
   );
 }

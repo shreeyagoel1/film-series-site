@@ -96,6 +96,35 @@ img { display: block; max-width: 100%; }
   letter-spacing: 0.02em;
 }
 
+/* ─── Era Sections ───────────────────────────────────────────────────────── */
+.era-section {
+  margin-bottom: 3.5rem;
+}
+
+.era-section__header {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid var(--black);
+}
+
+.era-section__label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--black);
+}
+
+.era-section__years {
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--gray-mid);
+}
+
 /* ─── Schedule ───────────────────────────────────────────────────────────── */
 .schedule {
   display: flex;
@@ -148,23 +177,61 @@ img { display: block; max-width: 100%; }
   color: var(--gray-dark);
 }
 
+.film-card__designer {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+  margin-bottom: 0.3rem;
+}
+
 .film-card__title {
   font-family: var(--font-serif);
-  font-size: 1.45rem;
+  font-size: 1.3rem;
   font-weight: 400;
-  margin-bottom: 0.2rem;
+  margin-bottom: 0.3rem;
+  line-height: 1.3;
 }
 
-.film-card__year {
-  font-size: 1rem;
+.film-card__credits {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  font-size: 0.78rem;
   color: var(--gray-mid);
-}
-
-.film-card__director {
-  font-size: 0.8rem;
-  color: var(--gray-mid);
-  letter-spacing: 0.05em;
   margin-bottom: 0.75rem;
+}
+
+.film-card__dot { color: var(--gray-light); }
+
+.film-card__type {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gray-mid);
+}
+
+.film-card__watch-note {
+  font-size: 0.82rem;
+  color: var(--gray-dark);
+  margin-bottom: 0.9rem;
+  padding: 0.6rem 0.8rem;
+  background: var(--cream);
+  border-left: 2px solid var(--accent);
+  line-height: 1.5;
+}
+
+.film-card__watch-label {
+  display: inline-block;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-dark);
+  margin-right: 0.5rem;
 }
 
 .film-card__description {

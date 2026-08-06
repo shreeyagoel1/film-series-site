@@ -21,7 +21,7 @@ export const films = [
     director: null,
     era: "late-80s",
     type: "Runway Archive",
-    date: "2026-08-12",
+    date: "2026-09-23",
     status: "upcoming",
     description:
       "Archival footage from Alaïa's defining shows — the bodycon silhouette at its most sculptural, engineered directly on the body with zero compromise.",
@@ -38,7 +38,7 @@ export const films = [
     director: null,
     era: "late-80s",
     type: "Runway Archive",
-    date: "2026-08-19",
+    date: "2026-09-30",
     status: "upcoming",
     description:
       "Montana's commanding power-shoulder silhouette at its apex — massive structured coats, militarized glamour, and the most dramatic proportions of the decade.",
@@ -55,7 +55,7 @@ export const films = [
     director: "Loïc Prigent",
     era: "late-80s",
     type: "Documentary",
-    date: "2026-08-26",
+    date: "2026-10-07",
     status: "upcoming",
     description:
       "A career-spanning portrait of Mugler's theatrical universe — exoskeletons, superhero women, insects and robots. The spectacle as philosophy.",
@@ -72,7 +72,7 @@ export const films = [
     director: "Jean Paul Gaultier",
     era: "late-80s",
     type: "Stage Show Film",
-    date: "2026-09-02",
+    date: "2026-10-14",
     status: "upcoming",
     description:
       "Gaultier's career retrospective as a live spectacle — the corset, the sailor stripe, the cone bra. Four decades of joyful, boundary-dissolving provocation.",
@@ -91,7 +91,7 @@ export const films = [
     director: null,
     era: "early-90s",
     type: "Runway Archive",
-    date: "2026-09-09",
+    date: "2026-10-21",
     status: "upcoming",
     description:
       "Lang's rigorous, stripped-back reduction — transparent fabrics, industrial details, the body revealed without sentimentality or ornament.",
@@ -108,7 +108,7 @@ export const films = [
     director: null,
     era: "early-90s",
     type: "Runway Archive",
-    date: "2026-09-16",
+    date: "2026-10-28",
     status: "upcoming",
     description:
       "Miuccia Prada's early anti-fashion fashion — the ugly shoe, the nylon backpack, deliberate bad taste elevated into radical intellectual provocation.",
@@ -125,7 +125,7 @@ export const films = [
     director: null,
     era: "early-90s",
     type: "Runway Archive",
-    date: "2026-09-23",
+    date: "2026-11-04",
     status: "upcoming",
     description:
       "Rei Kawakubo's early Paris shows — the black, the holes, the asymmetry of the Destroy collection. Fashion as a philosophical argument that refuses to flatter.",
@@ -142,7 +142,7 @@ export const films = [
     director: "Reiner Holzemer",
     era: "early-90s",
     type: "Documentary",
-    date: "2026-09-30",
+    date: "2026-11-11",
     status: "upcoming",
     description:
       "The cult Belgian designer through the voices of the people who worked with him — anonymity, deconstruction, and the white lab coat as both uniform and philosophy.",
@@ -161,7 +161,7 @@ export const films = [
     director: null,
     era: "mid-90s",
     type: "Runway Archive",
-    date: "2026-10-07",
+    date: "2026-11-18",
     status: "upcoming",
     description:
       "Klein's peak minimalism — bare skin, slip dresses, Kate Moss. The look that made a whole decade believe understatement was the only statement worth making.",
@@ -178,7 +178,7 @@ export const films = [
     director: null,
     era: "mid-90s",
     type: "Runway Archive",
-    date: "2026-10-14",
+    date: "2026-11-25",
     status: "upcoming",
     description:
       "Sander's rigorous reduction — flawless tailoring in near-silence. The woman who made austerity feel like the only luxury worth having.",
@@ -195,7 +195,7 @@ export const films = [
     director: "Wim Wenders",
     era: "mid-90s",
     type: "Art Film / Documentary",
-    date: "2026-10-21",
+    date: "2026-12-02",
     status: "upcoming",
     description:
       "Wim Wenders follows Yamamoto through Tokyo and Paris — a meditation on identity, cities, culture, and what it means to make clothes in a world of images.",
@@ -214,7 +214,7 @@ export const films = [
     director: "Ian Bonhôte & Peter Ettedgui",
     era: "late-90s",
     type: "Documentary",
-    date: "2026-10-28",
+    date: "2026-12-09",
     status: "upcoming",
     description:
       "The definitive portrait of Lee McQueen — from Savile Row to the runway shows that shocked the world, told through archive footage and intimate interviews.",
@@ -231,7 +231,7 @@ export const films = [
     director: null,
     era: "late-90s",
     type: "Runway Archive",
-    date: "2026-11-04",
+    date: "2026-12-16",
     status: "upcoming",
     description:
       "Galliano at his most delirious — the Homeless couture, the Egyptian pharaohs, Masai warriors and Edwardian dandies remade for the Paris runway.",
@@ -248,7 +248,7 @@ export const films = [
     director: null,
     era: "late-90s",
     type: "Runway Archive",
-    date: "2026-11-11",
+    date: "2026-12-23",
     status: "upcoming",
     description:
       "The chairs that become dresses, the remote-controlled skirt — Chalayan's conceptual shows where technology, politics, and clothing dissolve into each other.",
@@ -267,7 +267,7 @@ export const films = [
     director: null,
     era: "early-2000s",
     type: "Runway Archive",
-    date: "2026-11-18",
+    date: "2026-12-30",
     status: "upcoming",
     description:
       "Ghesquière's space-age Balenciaga — futurist armor, the reinvented motorcycle jacket, conceptual tailoring that made him the designer of the decade.",
@@ -284,7 +284,7 @@ export const films = [
     director: null,
     era: "early-2000s",
     type: "Runway Archive",
-    date: "2026-11-25",
+    date: "2027-01-06",
     status: "upcoming",
     description:
       "Galliano's Hall of Mirrors spectacle — a single landmark couture show distilled into a complete argument for fashion as theater, fantasy, and fine art.",
@@ -301,7 +301,7 @@ export const films = [
     director: null,
     era: "early-2000s",
     type: "Runway Archive",
-    date: "2026-12-02",
+    date: "2027-01-13",
     status: "upcoming",
     description:
       "Ford's turnaround of Gucci — velvet hip-huggers, G-logo sensuality, unapologetic sexuality. The show that made everyone want to be Gucci.",
@@ -318,7 +318,7 @@ export const films = [
     director: null,
     era: "early-2000s",
     type: "Runway Archive",
-    date: "2026-12-09",
+    date: "2027-01-20",
     status: "upcoming",
     description:
       "The Dutch duo's most conceptual shows — dresses layered atop dresses, collections worn in reverse, the runway as gallery installation.",
@@ -337,7 +337,7 @@ export const films = [
     director: null,
     era: "2010s",
     type: "Runway Archive",
-    date: "2026-12-16",
+    date: "2027-01-27",
     status: "upcoming",
     description:
       "The definitive decade of intellectual women's fashion — the Céline tote, the fur slide, the quiet confidence that made Philo the designer's designer.",
@@ -354,7 +354,7 @@ export const films = [
     director: "Frédéric Tcheng",
     era: "2010s",
     type: "Documentary",
-    date: "2026-12-23",
+    date: "2027-02-03",
     status: "upcoming",
     description:
       "Raf Simons arrives at Dior with eight weeks to make his first haute couture collection — the best pressure-cooker documentary fashion has produced.",
@@ -371,7 +371,7 @@ export const films = [
     director: null,
     era: "2010s",
     type: "Runway Archive",
-    date: "2026-12-30",
+    date: "2027-02-10",
     status: "upcoming",
     description:
       "Owens at his most provocative — men carrying other men as backpacks, dancers in formation on the Palais de Tokyo steps, the body reimagined as architecture.",
@@ -388,7 +388,7 @@ export const films = [
     director: null,
     era: "2010s",
     type: "Runway Archive",
-    date: "2027-01-06",
+    date: "2027-02-17",
     status: "upcoming",
     description:
       "Demna Gvasalia's debut era — the DHL t-shirt, the overstretched proportions, the anti-fashion statement that immediately became the most copied fashion in the world.",

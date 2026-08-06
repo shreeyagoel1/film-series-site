@@ -8,7 +8,7 @@ export default function Schedule() {
         <h1 className="page__title">Schedule</h1>
         <p className="page__subtitle">
           22 screenings — one designer per week, in roughly chronological order.
-          Wednesdays from August 2026 to January 2027.
+          Wednesdays from September 2026 to February 2027.
         </p>
       </div>
 

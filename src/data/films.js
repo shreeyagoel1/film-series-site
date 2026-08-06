@@ -151,6 +151,42 @@ export const films = [
     notes: null,
   },
 
+  // ── NYC Double Feature ────────────────────────────────────────────────────
+  {
+    id: 23,
+    designer: "Marc Jacobs",
+    title: "Marc Jacobs — Perry Ellis Grunge Show & Own Label Archive (1992–1997)",
+    filmYear: null,
+    collectionEra: "1992–1997",
+    director: null,
+    era: "early-90s",
+    type: "Runway Archive",
+    date: "2026-11-18",
+    status: "upcoming",
+    description:
+      "The 1992 Perry Ellis grunge show that got him fired — flannel, Doc Martens, and thrift-store proportions on a luxury runway — then the early years of his own label finding its voice.",
+    tags: ["NYC", "grunge", "downtown", "double feature", "archive"],
+    watchNote: "YouTube — search: Marc Jacobs Perry Ellis 1992 grunge show. His own label shows from the mid-90s are also on Vogue's channel.",
+    notes: null,
+  },
+  {
+    id: 24,
+    designer: "Anna Sui",
+    title: "Anna Sui Runway Archive (1991–1997)",
+    filmYear: null,
+    collectionEra: "1991–1997",
+    director: null,
+    era: "early-90s",
+    type: "Runway Archive",
+    date: "2026-11-18",
+    status: "upcoming",
+    description:
+      "The downtown NYC counterpoint to European minimalism — bohemian, witchy, rock-and-roll, pulling from 60s mod, 70s glam, and Victorian gothic simultaneously. Her 1991 debut had Naomi Campbell walking as a personal favor.",
+    tags: ["NYC", "bohemian", "rock", "downtown", "double feature", "archive"],
+    watchNote: "YouTube — search: Anna Sui runway 1991 or Anna Sui 90s show archive.",
+    notes: null,
+  },
+
   // ── Mid 90s ───────────────────────────────────────────────────────────────
   {
     id: 9,
@@ -161,7 +197,7 @@ export const films = [
     director: null,
     era: "mid-90s",
     type: "Runway Archive",
-    date: "2026-11-18",
+    date: "2026-11-25",
     status: "upcoming",
     description:
       "Klein's peak minimalism — bare skin, slip dresses, Kate Moss. The look that made a whole decade believe understatement was the only statement worth making.",
@@ -178,7 +214,7 @@ export const films = [
     director: null,
     era: "mid-90s",
     type: "Runway Archive",
-    date: "2026-11-25",
+    date: "2026-12-02",
     status: "upcoming",
     description:
       "Sander's rigorous reduction — flawless tailoring in near-silence. The woman who made austerity feel like the only luxury worth having.",
@@ -195,7 +231,7 @@ export const films = [
     director: "Wim Wenders",
     era: "mid-90s",
     type: "Art Film / Documentary",
-    date: "2026-12-02",
+    date: "2026-12-09",
     status: "upcoming",
     description:
       "Wim Wenders follows Yamamoto through Tokyo and Paris — a meditation on identity, cities, culture, and what it means to make clothes in a world of images.",
@@ -214,7 +250,7 @@ export const films = [
     director: "Ian Bonhôte & Peter Ettedgui",
     era: "late-90s",
     type: "Documentary",
-    date: "2026-12-09",
+    date: "2026-12-16",
     status: "upcoming",
     description:
       "The definitive portrait of Lee McQueen — from Savile Row to the runway shows that shocked the world, told through archive footage and intimate interviews.",
@@ -231,7 +267,7 @@ export const films = [
     director: null,
     era: "late-90s",
     type: "Runway Archive",
-    date: "2026-12-16",
+    date: "2026-12-23",
     status: "upcoming",
     description:
       "Galliano at his most delirious — the Homeless couture, the Egyptian pharaohs, Masai warriors and Edwardian dandies remade for the Paris runway.",
@@ -248,7 +284,7 @@ export const films = [
     director: null,
     era: "late-90s",
     type: "Runway Archive",
-    date: "2026-12-23",
+    date: "2026-12-30",
     status: "upcoming",
     description:
       "The chairs that become dresses, the remote-controlled skirt — Chalayan's conceptual shows where technology, politics, and clothing dissolve into each other.",
@@ -267,7 +303,7 @@ export const films = [
     director: null,
     era: "early-2000s",
     type: "Runway Archive",
-    date: "2026-12-30",
+    date: "2027-01-06",
     status: "upcoming",
     description:
       "Ghesquière's space-age Balenciaga — futurist armor, the reinvented motorcycle jacket, conceptual tailoring that made him the designer of the decade.",
@@ -284,7 +320,7 @@ export const films = [
     director: null,
     era: "early-2000s",
     type: "Runway Archive",
-    date: "2027-01-06",
+    date: "2027-01-13",
     status: "upcoming",
     description:
       "Galliano's Hall of Mirrors spectacle — a single landmark couture show distilled into a complete argument for fashion as theater, fantasy, and fine art.",
@@ -301,7 +337,7 @@ export const films = [
     director: null,
     era: "early-2000s",
     type: "Runway Archive",
-    date: "2027-01-13",
+    date: "2027-01-20",
     status: "upcoming",
     description:
       "Ford's turnaround of Gucci — velvet hip-huggers, G-logo sensuality, unapologetic sexuality. The show that made everyone want to be Gucci.",
@@ -318,7 +354,7 @@ export const films = [
     director: null,
     era: "early-2000s",
     type: "Runway Archive",
-    date: "2027-01-20",
+    date: "2027-01-27",
     status: "upcoming",
     description:
       "The Dutch duo's most conceptual shows — dresses layered atop dresses, collections worn in reverse, the runway as gallery installation.",
@@ -337,7 +373,7 @@ export const films = [
     director: null,
     era: "2010s",
     type: "Runway Archive",
-    date: "2027-01-27",
+    date: "2027-02-03",
     status: "upcoming",
     description:
       "The definitive decade of intellectual women's fashion — the Céline tote, the fur slide, the quiet confidence that made Philo the designer's designer.",
@@ -354,7 +390,7 @@ export const films = [
     director: "Frédéric Tcheng",
     era: "2010s",
     type: "Documentary",
-    date: "2027-02-03",
+    date: "2027-02-10",
     status: "upcoming",
     description:
       "Raf Simons arrives at Dior with eight weeks to make his first haute couture collection — the best pressure-cooker documentary fashion has produced.",
@@ -371,7 +407,7 @@ export const films = [
     director: null,
     era: "2010s",
     type: "Runway Archive",
-    date: "2027-02-10",
+    date: "2027-02-17",
     status: "upcoming",
     description:
       "Owens at his most provocative — men carrying other men as backpacks, dancers in formation on the Palais de Tokyo steps, the body reimagined as architecture.",
@@ -388,7 +424,7 @@ export const films = [
     director: null,
     era: "2010s",
     type: "Runway Archive",
-    date: "2027-02-17",
+    date: "2027-02-24",
     status: "upcoming",
     description:
       "Demna Gvasalia's debut era — the DHL t-shirt, the overstretched proportions, the anti-fashion statement that immediately became the most copied fashion in the world.",

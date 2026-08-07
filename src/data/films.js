@@ -451,6 +451,23 @@ export const films = [
     watchNote: "YouTube — search: Vetements AW 2015 or Vetements SS 2016, on SHOWstudio and Vogue.",
     notes: null,
   },
+  {
+    id: 26,
+    designer: "Isabel Marant",
+    title: "Isabel Marant Runway Archive (2010–2016)",
+    filmYear: null,
+    collectionEra: "2010–2016",
+    director: null,
+    era: "2010s",
+    type: "Runway Archive",
+    date: "2027-03-10",
+    status: "upcoming",
+    description:
+      "Marant's peak decade — the wedge sneaker, the off-shoulder, the rock-inflected Parisian bohemian ease that made 'French girl style' a global shorthand. Less conceptual than her contemporaries, more wearable, and no less considered for it.",
+    tags: ["Paris", "bohemian", "Parisian cool", "rock", "archive"],
+    watchNote: "YouTube — Vogue Runway channel. Search: Isabel Marant runway 2012 or Isabel Marant show archive.",
+    notes: null,
+  },
 ];
 
 export const statusLabel = {

@@ -1,37 +1,54 @@
+import { useState } from "react";
 import { films, eras } from "../data/films";
 import FilmCard from "../components/FilmCard";
 
 export default function Schedule() {
+  const [activeEra, setActiveEra] = useState(eras[0].id);
+
+  const activeEraData = eras.find((e) => e.id === activeEra);
+  const activeFilms = films
+    .filter((f) => f.era === activeEra)
+    .sort((a, b) => new Date(a.date) - new Date(b.date));
+
   return (
     <main className="page">
       <div className="page__header">
         <h1 className="page__title">Schedule</h1>
         <p className="page__subtitle">
-          25 designers across 24 weeks — roughly chronological, with one double-feature night.
+          26 designers across 25 weeks — roughly chronological, with one double-feature night.
           Wednesdays from September 2026 to March 2027.
         </p>
       </div>
 
-      {eras.map((era) => {
-        const eraFilms = films
-          .filter((f) => f.era === era.id)
-          .sort((a, b) => new Date(a.date) - new Date(b.date));
-        if (eraFilms.length === 0) return null;
+      <div className="schedule-tabs">
+        {eras.map((era) => {
+          const count = films.filter((f) => f.era === era.id).length;
+          if (count === 0) return null;
+          return (
+            <button
+              key={era.id}
+              className={`schedule-tab${activeEra === era.id ? " schedule-tab--active" : ""}`}
+              onClick={() => setActiveEra(era.id)}
+            >
+              <span className="schedule-tab__label">{era.label}</span>
+              <span className="schedule-tab__years">{era.years}</span>
+            </button>
+          );
+        })}
+      </div>
 
-        return (
-          <section key={era.id} className="era-section">
-            <div className="era-section__header">
-              <h2 className="era-section__label">{era.label}</h2>
-              <span className="era-section__years">{era.years}</span>
-            </div>
-            <div className="schedule">
-              {eraFilms.map((film) => (
-                <FilmCard key={film.id} film={film} />
-              ))}
-            </div>
-          </section>
-        );
-      })}
+      <section className="era-section">
+        <div className="era-section__tab-header">
+          <h2 className="era-section__label">{activeEraData.label}</h2>
+          <span className="era-section__years">{activeEraData.years}</span>
+          <span className="era-section__count">{activeFilms.length} {activeFilms.length === 1 ? "screening" : "screenings"}</span>
+        </div>
+        <div className="schedule">
+          {activeFilms.map((film) => (
+            <FilmCard key={film.id} film={film} />
+          ))}
+        </div>
+      </section>
     </main>
   );
 }

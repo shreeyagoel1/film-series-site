@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 const links = [
   { to: "/", label: "Schedule" },
   { to: "/notes", label: "Notes" },
-  { to: "/moodboard", label: "Mood Board" },
+  // { to: "/moodboard", label: "Mood Board" },
 ];
 
 export default function Nav() {

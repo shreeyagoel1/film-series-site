@@ -490,3 +490,75 @@ img { display: block; max-width: 100%; }
   .collage-section__header { flex-direction: column; gap: 0.5rem; }
   .moodboard-intro { padding: 2rem 1rem 1.5rem; }
 }
+
+/* ─── Schedule Tabs ──────────────────────────────────────────────────────── */
+.schedule-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--black);
+}
+
+.schedule-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding: 0.75rem 1.25rem;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.schedule-tab:hover {
+  background: var(--gray-light);
+}
+
+.schedule-tab--active {
+  border-bottom-color: var(--black);
+  background: var(--white);
+}
+
+.schedule-tab__label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--black);
+}
+
+.schedule-tab:not(.schedule-tab--active) .schedule-tab__label {
+  color: var(--gray-mid);
+}
+
+.schedule-tab__years {
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  color: var(--gray-mid);
+}
+
+.era-section__tab-header {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.era-section__count {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--gray-mid);
+  margin-left: auto;
+}
+
+@media (max-width: 600px) {
+  .schedule-tabs { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+  .schedule-tabs::-webkit-scrollbar { display: none; }
+  .schedule-tab { padding: 0.65rem 1rem; white-space: nowrap; }
+}
